@@ -1,18 +1,66 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="ca">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>MORSÉ</title>
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="#">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MORSÉ: un blog per descobrir receptes, ingredients i plats de cuina.">
+  <title>Inici | MORSÉ</title>
 </head>
-
 <body>
-    <header></header>
+  <header>
+    <p><strong>MORSÉ</strong> · Bloc de plats de cuina</p>
 
+    <nav aria-label="Navegació principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Inici</a></li>
+        <li><a href="html/posts.html">Entrades</a></li>
+        <li><a href="html/about.html">Qui som?</a></li>
+        <li><a href="html/contact.html">Contacte</a></li>
+        <li><a href="html/login.html">Inicia sessió</a></li>
+        <li><a href="html/register.html">Registra't</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="benvinguda">
+      <h1 id="benvinguda">Benvinguts a MORSÉ</h1>
+      <p>Un espai per gaudir de la cuina, descobrir ingredients especials i conèixer plats d'arreu del món.</p>
+
+      <figure>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="banner-titol banner-descripcio">
+          <title id="banner-titol">Un plat ple de sabors</title>
+          <desc id="banner-descripcio">Il·lustració d'un plat amb ingredients frescos sobre un fons càlid.</desc>
+          <rect width="1200" height="420" fill="#f3e7d3" />
+          <circle cx="600" cy="210" r="165" fill="#fffaf0" />
+          <circle cx="600" cy="210" r="132" fill="#e9d6b8" />
+          <circle cx="600" cy="210" r="112" fill="#fffaf0" />
+          <ellipse cx="555" cy="190" rx="34" ry="52" fill="#6c9b53" transform="rotate(-28 555 190)" />
+          <ellipse cx="620" cy="175" rx="30" ry="47" fill="#86ad5e" transform="rotate(24 620 175)" />
+          <ellipse cx="652" cy="231" rx="35" ry="52" fill="#527e48" transform="rotate(42 652 231)" />
+          <ellipse cx="575" cy="250" rx="29" ry="44" fill="#9ab966" transform="rotate(58 575 250)" />
+          <circle cx="600" cy="215" r="29" fill="#d96d43" />
+          <circle cx="535" cy="228" r="17" fill="#e9ad4d" />
+          <circle cx="664" cy="184" r="16" fill="#d96d43" />
+          <path d="M0 340 Q220 295 410 350 T820 345 T1200 325 V420 H0Z" fill="#d6b48b" />
+        </svg>
+        <figcaption>Cuina per descobrir, compartir i assaborir.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="ultimes-entrades">
+      <h2 id="ultimes-entrades">Últimes entrades</h2>
+      <article>
+        <h3><a href="html/posts.html">Wagyu: l'excel·lència de la carn japonesa</a></h3>
+        <p><time datetime="2026-11-23">23 de novembre de 2026</time></p>
+        <p>Descobreix què fa tan especial aquesta carn japonesa, coneguda pel seu marbrejat i la seva textura tendra.</p>
+        <p><a href="html/posts.html">Llegeix l'entrada</a></p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Àlex Campos i Hugo Fernandez · Projecte MORSÉ</p>
+  </footer>
 </body>
-
 </html>
